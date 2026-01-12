@@ -1,0 +1,5 @@
+{
+  "name": "Aegis Sentinel: Enterprise Malware Analysis Suite",
+  "description": "A high-performance, SOC-ready malware detection and analysis system featuring real-time monitoring, static/dynamic behavioral analysis, and AI-powered threat explainability.",
+  "requestFramePermissions": []
+}
